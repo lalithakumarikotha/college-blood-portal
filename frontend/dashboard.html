@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+
+<nav class="bg-gradient-to-r from-purple-600 via-purple-400 to-purple-700 text-white px-8 py-4">
+  <h1 class="text-2xl font-semibold text-center">Student Dashboard</h1>
+</nav>
+
+<div class="p-10">
+
+<div class="bg-white p-6 rounded-xl shadow mb-6 flex gap-4">
+  <input id="branch" placeholder="Filter by Branch" class="input">
+  <input id="blood" placeholder="Filter by Blood Group" class="input">
+  <button onclick="loadData()" class="bg-purple-600 text-white px-6 rounded-lg">
+    Search
+  </button>
+</div>
+
+<div class="bg-white rounded-xl shadow overflow-x-auto">
+<table class="w-full text-center">
+<thead class="bg-purple-300">
+<tr>
+<th class="p-3">ID</th>
+<th>Name</th>
+<th>Branch</th>
+<th>Blood</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="data"></tbody>
+</table>
+</div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+
+<style>
+.input{
+ border:1px solid #ccc;
+ padding:8px;
+ border-radius:6px;
+}
+</style>
+
+</body>
+</html>
